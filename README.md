@@ -2,7 +2,7 @@
 
 At **Fingerprint**, I monitor detection across **500+ AI agents** and turn misclassified browser requests into regression tests. At **Phydata**, I built computer vision pipelines that turned videos of human demonstrations into training data for robots.
 
-<img src="./skills.svg" width="100%" alt="C++ · Python · TypeScript · JavaScript · Node.js · Next.js · Git · OpenCV · NumPy · MediaPipe · SQLite · Flask · Canvas · KaTeX" />
+<img src="https://github.com/RC-6989/RC-6989/raw/bcfb60b16020d2ae89d11ffebef4cea9dad60a83/skills.svg" width="100%" alt="Python · C++ · TypeScript · JavaScript · React · Next.js · Node.js · PyTorch · TensorFlow · NumPy · OpenCV · SQL · Docker · Git" />
 
 <a href="https://www.rohitchavali.com/"><img src="./portfolio.svg" width="100%" alt="Explore Rohit Chavali’s portfolio at rohitchavali.com" /></a>
 
