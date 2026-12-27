@@ -1,4 +1,4 @@
-<img src="./signal.svg?v=2" width="100%" alt="Rohit Chavali · Waterloo Computer Engineering · Software Engineer at Fingerprint" />
+<img src="https://github.com/RC-6989/RC-6989/raw/23a4a95c5d35c85b7f35e16f5196192027f753a4/signal.svg" width="100%" alt="Rohit Chavali · Waterloo Computer Engineering · Associate Software Engineer at Fingerprint" />
 
 <p align="center"><a href="https://www.rohitchavali.com"><b>Portfolio ↗</b></a>　 /　 <a href="https://www.rohitchavali.com/Rohit_Chavali_Resume.pdf">Résumé</a>　 /　 <a href="https://www.linkedin.com/in/rohitchavali/">LinkedIn</a>　 /　 <a href="https://www.rohitchavali.com/projects">Demos ↗</a></p>
 
