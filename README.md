@@ -2,9 +2,7 @@
 
 ## [rohitchavali.com ↗](https://www.rohitchavali.com/)
 
-I built a little city into my portfolio. Send a train across the skyline, switch to blue hour, or hit <kbd>Play</kbd> for a game of **Rooftop Run**.
-
-**[Explore the city ↗](https://www.rohitchavali.com/)**　 ·　 [Projects](https://www.rohitchavali.com/projects)　 ·　 [Experience](https://www.rohitchavali.com/work)　 ·　 [Résumé](https://www.rohitchavali.com/Rohit_Chavali_Resume.pdf)　 ·　 [LinkedIn](https://www.linkedin.com/in/rohitchavali/)
+[Projects](https://www.rohitchavali.com/projects)　 ·　 [Experience](https://www.rohitchavali.com/work)　 ·　 [Résumé](https://www.rohitchavali.com/Rohit_Chavali_Resume.pdf)　 ·　 [LinkedIn](https://www.linkedin.com/in/rohitchavali/)
 
 ### Engineering
 
